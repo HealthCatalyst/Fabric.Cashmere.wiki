@@ -22,5 +22,6 @@
   * [1995](https://github.com/HealthCatalyst/Fabric.Cashmere/issues/1995)
   * [1706](https://github.com/HealthCatalyst/Fabric.Cashmere/issues/1706)
   * [2010](https://github.com/HealthCatalyst/Fabric.Cashmere/issues/2010)
-* Tabs & Tab Overflow [1965](https://github.com/HealthCatalyst/Fabric.Cashmere/issues/1965)
+* Tabs & Tab Overflow
+  * [1965](https://github.com/HealthCatalyst/Fabric.Cashmere/issues/1965)
 
