@@ -12,7 +12,7 @@
 * Personas (Content Team)
   * Overhaul / Simplify / Restructure
   * CDP Additions
-* Trademarks (Content Team)
+* Trademarks (Content Team/Cass/Christina?)
 * Brand Refresh bring into Cashmere (February) (Andrew/Content Team)
 * Hc-Icons Update & Guidance on how to use them (Andrew/Cory/Cass)
 * Date Range - UI Updates / Guide (Cory)
