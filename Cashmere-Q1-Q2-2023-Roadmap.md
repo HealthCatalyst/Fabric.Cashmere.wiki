@@ -9,10 +9,10 @@
   * [2026](https://github.com/HealthCatalyst/Fabric.Cashmere/issues/2026)
   * [2027](https://github.com/HealthCatalyst/Fabric.Cashmere/issues/2027)
 * Documentation Style & Usage - migrate forms from Google docs to AppInsights (surface in Pop Insights)
-* Personas (Content Team)
+* Personas (Content Team/Cass/Christina?)
   * Overhaul / Simplify / Restructure
   * CDP Additions
-* Trademarks (Content Team/Cass/Christina?)
+* Trademarks (Content Team)
 * Brand Refresh bring into Cashmere (February) (Andrew/Content Team)
 * Hc-Icons Update & Guidance on how to use them (Andrew/Cory/Cass)
 * Date Range - UI Updates / Guide (Cory)
