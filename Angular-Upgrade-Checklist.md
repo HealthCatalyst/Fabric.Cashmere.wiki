@@ -1,7 +1,7 @@
 Things to remember when upgrading Cashmere's angular dependency. Let's keep adding to this!
 
-* Run update command (https://angular.io/cli/update)
-* Run through update checklist (update.angular.io)
+* Run through update checklist (https://update.angular.io)
+     * `Update` command in the cli: (https://angular.io/cli/update)
 * Check versions
      * Ng-select (https://github.com/ng-select/ng-select)
      * Cdk (match angular version)
