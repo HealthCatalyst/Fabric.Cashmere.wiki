@@ -4,6 +4,7 @@ Things to remember when upgrading Cashmere's angular dependency. Let's keep addi
      * `Update` command in the cli: (https://angular.io/cli/update)
 * Check versions
      * Ng-select (https://github.com/ng-select/ng-select)
+     * Ngx-slider (https://www.npmjs.com/package/ngx-slider-v2?activeTab=readme)
      * Cdk (match angular version)
      * RxJs (https://angular.io/guide/versions)
      * Typescript (https://angular.io/guide/versions)
