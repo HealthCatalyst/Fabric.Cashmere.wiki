@@ -6,8 +6,8 @@ Things to remember when upgrading Cashmere's angular dependency. Let's keep addi
      * Ng-select (https://github.com/ng-select/ng-select)
      * Ngx-slider (https://www.npmjs.com/package/ngx-slider-v2?activeTab=readme)
      * Cdk (match angular version)
-     * RxJs (https://angular.io/guide/versions)
-     * Typescript (https://angular.io/guide/versions)
+     * RxJs (https://angular.dev/reference/versions)
+     * Typescript (https://angular.dev/reference/versions)
      * Other packages as needed
 * Update secondary package.json files
      * Fabric.Cashmere/projects/cashmere-examples/src/project-template/package.json
