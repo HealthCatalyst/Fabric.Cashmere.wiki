@@ -11,5 +11,5 @@ Things to remember when upgrading Cashmere's angular dependency. Let's keep addi
      * Other packages as needed
 * Update secondary package.json files
      * Fabric.Cashmere/projects/cashmere-examples/src/project-template/package.json
-     * Fabric.Cashmere/projects/cashmere/package.json
+     * Fabric.Cashmere/projects/cashmere/package.json (check peer deps as well)
 * Update getting started guide as needed (Fabric.Cashmere/guides/getting-started.md)
